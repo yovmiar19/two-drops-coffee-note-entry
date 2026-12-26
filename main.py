@@ -1,6 +1,6 @@
 import os
 
-LINE = "Thanks for the two drops \u2014 a tasting menu, not a beverage. Next time, leave a cup or make a pot."
+LINE = "Thanks for the two drops — a coffee sample, not a serving. Next time, take the last cup or make the next pot."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
